@@ -41,7 +41,8 @@ RDCPartner ("Licensor") grants you a limited, non-exclusive, non-transferable li
 ## Fees and Taxes
 
 - Paid licenses are sold per organization for one year at a fixed price per user range (tier); there is no per-user price. Current tiers and prices are published on the Extension's Pricing page.
-- Different prices apply to organizations in the Republic of Türkiye and to organizations in other countries.
+- Standard prices apply to all organizations unless local market pricing applies.
+- Local market pricing: RDCPartner may offer local market prices in selected markets. Local market prices apply only to organizations invoiced in that market, that is, with a registered address and tax number in that market, and eligibility is confirmed at purchase. Local market pricing currently applies to the Republic of Türkiye.
 - Prices exclude taxes. Value added tax (KDV in Türkiye, VAT elsewhere) and other applicable taxes are added to the price.
 - Fees are paid to RDCPartner, and the license is delivered as a license key issued by the GOTime license server. Fees are not billed through the Azure DevOps Marketplace.
 

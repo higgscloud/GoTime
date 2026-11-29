@@ -88,7 +88,8 @@ Fiyatlara KDV dahil değildir.
 
 - 30 günlük deneme, en çok 100 kullanıcı için bütün özellikleri içerir ve her kuruluşa bir kez verilir.
 - Free Tier en çok 5 kullanıcı için ücretsizdir ama yine de GOTime lisans sunucusunun verdiği bir lisanstır: support@rdcpartner.com adresinden isteyin.
-- Türkiye dışındaki kuruluşlar için uluslararası fiyatlar geçerlidir; GOTime Settings sayfasındaki **International** fiyat listesi ve kılavuzun İngilizce sürümü bu fiyatları gösterir.
+- Bu kılavuzdaki fiyatlar Türkiye yerel pazar fiyatlarıdır. Yerel pazar fiyatı, Türkiye'de faturalanan (Türkiye adresi ve vergi numarası olan) kuruluşlara uygulanır; uygunluk satın almada doğrulanır.
+- Öteki kuruluşlar için standart fiyatlar geçerlidir; GOTime Settings sayfasındaki **Standard** fiyat listesi ve kılavuzun İngilizce sürümü bu fiyatları gösterir.
 - Lisans satın almak, yenilemek ya da yükseltmek için support@rdcpartner.com adresine yazın.
 
 [[new]] GOTime 2.0'a yükseltmeden sonra, daha önce GOTime 1.x kullanan kuruluşların kullanıcıları hoş geldiniz penceresini bir kez görür. Pencere verilerin korunduğunu bildirir, lisans türünü ve bitiş tarihini gösterir. Pencere tarayıcı diline göre Türkçe ya da İngilizce açılır.

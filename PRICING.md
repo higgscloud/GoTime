@@ -2,7 +2,7 @@
 
 Every GOTime plan covers a range of users for **one fixed annual price**. There is no per-user price. Prices are in USD and billed annually.
 
-> **Organizations in Türkiye**: local pricing applies. See the Turkish user guide in the product (**GOTime → GOTime Guide → Türkçe**) or contact **support@rdcpartner.com**.
+> **Local market pricing:** GOTime offers local market prices in selected markets. Local market prices apply to organizations invoiced in that market (registered address and tax number in the market) and are confirmed at purchase. Currently available in **Türkiye**: [local market price list (Türkçe)](https://github.com/higgscloud/GoTime/blob/main/FIYATLAR.md).
 
 ## A license is always required
 

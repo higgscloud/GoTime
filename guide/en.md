@@ -86,7 +86,7 @@ Prices exclude VAT.
 
 - The 30-day trial includes all features for up to 100 users and is issued once per organization.
 - The Free Tier is free for up to 5 users, but it is still a license from the GOTime license server: request it from support@rdcpartner.com.
-- Organizations in Türkiye: local pricing applies. The Turkish version of this guide (**Türkçe**) and the **Türkiye** price list in GOTime Settings show it.
+- Local market pricing: organizations invoiced in Türkiye (registered address and tax number in Türkiye) get local market prices. The **Local market: Türkiye** price list in GOTime Settings and the Turkish version of this guide (**Türkçe**) show them; eligibility is confirmed at purchase.
 - To buy, renew or upgrade a license, write to support@rdcpartner.com.
 
 [[new]] After the upgrade to GOTime 2.0, users of organizations that used GOTime 1.x see a welcome window once. It confirms that the data was kept and shows the license type and expiry date. The window appears in English or Turkish depending on the browser language.

@@ -10,7 +10,7 @@ Time tracking for Azure DevOps work items: log effort on work items, see it on a
 ## Documents
 
 - User guide: [English](guide/en.md) · [Türkçe](guide/tr.md)
-- [Pricing](PRICING.md)
+- [Pricing](PRICING.md) · Local market pricing: [Türkiye (Türkçe)](FIYATLAR.md)
 - [End User License Agreement](EULA.md)
 - [Privacy Policy](PRIVACY_POLICY.md)
 - [Support](SUPPORT.md)
